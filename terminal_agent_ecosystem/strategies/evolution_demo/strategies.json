@@ -1,0 +1,66 @@
+{
+  "strat_aecdcef7": {
+    "strategy_id": "strat_aecdcef7",
+    "name": "numeric_missing_median",
+    "description": "数值列缺失值使用中位数填充",
+    "applicable_patterns": {
+      "data_type": "numeric",
+      "issue": "missing"
+    },
+    "actions": [
+      {
+        "action": "fill_missing",
+        "method": "median"
+      }
+    ],
+    "success_count": 0,
+    "failure_count": 0,
+    "created_at": "2026-05-24T05:01:22.222068",
+    "updated_at": "2026-05-24T05:01:22.222068",
+    "version": 1
+  },
+  "strat_727ae634": {
+    "strategy_id": "strat_727ae634",
+    "name": "numeric_outlier_iqr",
+    "description": "数值列异常值使用IQR法检测和裁剪",
+    "applicable_patterns": {
+      "data_type": "numeric",
+      "issue": "outlier"
+    },
+    "actions": [
+      {
+        "action": "detect_outlier",
+        "method": "iqr"
+      },
+      {
+        "action": "handle_outlier",
+        "method": "clip"
+      }
+    ],
+    "success_count": 0,
+    "failure_count": 0,
+    "created_at": "2026-05-24T05:01:22.222068",
+    "updated_at": "2026-05-24T05:01:22.222068",
+    "version": 1
+  },
+  "strat_68eb8366": {
+    "strategy_id": "strat_68eb8366",
+    "name": "text_missing_mode",
+    "description": "文本列缺失值使用众数填充",
+    "applicable_patterns": {
+      "data_type": "text",
+      "issue": "missing"
+    },
+    "actions": [
+      {
+        "action": "fill_missing",
+        "method": "mode"
+      }
+    ],
+    "success_count": 0,
+    "failure_count": 0,
+    "created_at": "2026-05-24T05:01:22.222068",
+    "updated_at": "2026-05-24T05:01:22.222068",
+    "version": 1
+  }
+}

@@ -1,0 +1,76 @@
+# 开发环境配置
+
+# 数据库配置（可选）
+database:
+  enabled: false
+  host: localhost
+  port: 5432
+  name: agent_ecosystem
+  user: postgres
+  password: ""
+
+# 日志配置
+logging:
+  level: DEBUG
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: logs/development.log
+  max_size_mb: 10
+  backup_count: 5
+
+# 数据处理智能体配置
+data_agent:
+  # 文件处理限制
+  max_file_size_mb: 100
+  max_memory_usage_mb: 500
+  max_rows: 1000000
+
+  # 支持的文件格式
+  supported_formats:
+    - csv
+    - json
+    - excel
+    - text
+
+  # 数据清洗配置
+  cleaning:
+    default_missing_strategy: fill  # drop, fill, ignore
+    default_fill_value: ""
+    remove_duplicates: true
+    convert_types: true
+
+  # 性能配置
+  performance:
+    chunk_size: 10000
+    use_multiprocessing: true
+    max_workers: 4
+
+  # 安全配置
+  security:
+    allowed_directories:
+      - ./config/test_data
+      - ./examples
+    blocked_extensions:
+      - .exe
+      - .bat
+      - .sh
+      - .py
+
+# 系统配置
+system:
+  check_interval_seconds: 30
+  health_check_timeout: 10
+  max_concurrent_tasks: 10
+
+# 测试配置
+testing:
+  generate_reports: true
+  report_dir: tests/reports/
+  keep_reports_days: 7
+  detailed_logging: true
+
+# 开发工具配置
+development:
+  hot_reload: true
+  debug_mode: true
+  profiling_enabled: false
+  profile_dir: logs/profiles/

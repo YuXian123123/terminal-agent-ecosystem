@@ -1,0 +1,87 @@
+{
+  "exp_e9881e93": {
+    "experience_id": "exp_e9881e93",
+    "timestamp": "2026-05-24T09:48:30.319804",
+    "task_type": "nlu_understand",
+    "input_pattern": {
+      "text": "分析销售数据"
+    },
+    "action_taken": "recognized_intent:analyze",
+    "result": "success",
+    "confidence": 0.8536785930560593,
+    "lessons_learned": [],
+    "context": {
+      "intent": "analyze"
+    },
+    "feedback": null,
+    "improvement_suggestions": []
+  },
+  "exp_c84859d1": {
+    "experience_id": "exp_c84859d1",
+    "timestamp": "2026-05-24T09:48:30.319804",
+    "task_type": "nlu_understand",
+    "input_pattern": {
+      "text": "清洗用户数据"
+    },
+    "action_taken": "recognized_intent:clean",
+    "result": "success",
+    "confidence": 0.5557743723230858,
+    "lessons_learned": [],
+    "context": {
+      "intent": "clean"
+    },
+    "feedback": null,
+    "improvement_suggestions": []
+  },
+  "exp_5894a5d6": {
+    "experience_id": "exp_5894a5d6",
+    "timestamp": "2026-05-24T09:48:30.319804",
+    "task_type": "nlu_understand",
+    "input_pattern": {
+      "text": "生成月度报告"
+    },
+    "action_taken": "recognized_intent:report",
+    "result": "success",
+    "confidence": 0.9999957523599364,
+    "lessons_learned": [],
+    "context": {
+      "intent": "report"
+    },
+    "feedback": null,
+    "improvement_suggestions": []
+  },
+  "exp_c5c1ae80": {
+    "experience_id": "exp_c5c1ae80",
+    "timestamp": "2026-05-24T09:48:30.319804",
+    "task_type": "nlu_understand",
+    "input_pattern": {
+      "text": "查询销售记录"
+    },
+    "action_taken": "recognized_intent:analyze",
+    "result": "success",
+    "confidence": 0.9084886829636845,
+    "lessons_learned": [],
+    "context": {
+      "intent": "analyze"
+    },
+    "feedback": null,
+    "improvement_suggestions": []
+  },
+  "exp_48b6858f": {
+    "experience_id": "exp_48b6858f",
+    "timestamp": "2026-05-24T09:48:30.319804",
+    "task_type": "nlu_understand",
+    "input_pattern": {
+      "text": "读取配置文件"
+    },
+    "action_taken": "recognized_intent:read",
+    "result": "success",
+    "confidence": 0.9999999497065118,
+    "lessons_learned": [],
+    "context": {
+      "intent": "read"
+    },
+    "feedback": null,
+    "improvement_suggestions": []
+  }
+}

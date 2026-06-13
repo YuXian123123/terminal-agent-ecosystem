@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rm -rf terminal_agent_ecosystem)",
+      "Bash(cd /d)",
+      "Bash(mkdir ai_001)",
+      "Bash(python *)",
+      "Bash(pip install *)",
+      "Bash(cat type_test_result.txt)",
+      "Bash(rm -f check_types.py type_test_result.txt)",
+      "Bash(mkdir -p D:/ai_001/terminal_agent_ecosystem/tests/unit/core/nlu)",
+      "Bash(mkdir -p D:/ai_001/terminal_agent_ecosystem/src/core/nlu)",
+      "Bash(grep -oP \"\\(?<=<p[^>]*>\\)[^<]{50,500}\\(?=</p>\\)\" \"D:/ai_001/知识黑洞引擎数学推导与实现.html\")"
+    ]
+  }
+}

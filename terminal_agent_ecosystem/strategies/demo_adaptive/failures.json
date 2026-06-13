@@ -1,0 +1,16 @@
+{
+  "fail_2cf9efc4": {
+    "failure_id": "fail_2cf9efc4",
+    "timestamp": "2026-05-24T05:01:22.222068",
+    "data_pattern": {
+      "rows": 1000000,
+      "columns": 1,
+      "has_missing": false
+    },
+    "attempted_strategy": "default",
+    "error_type": "memory_error",
+    "error_message": "Memory allocation failed for large dataset",
+    "root_cause": null,
+    "solution": null
+  }
+}

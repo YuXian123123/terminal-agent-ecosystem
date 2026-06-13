@@ -1,0 +1,98 @@
+# 测试环境配置
+
+# 数据库配置（测试用内存数据库）
+database:
+  enabled: false
+  type: sqlite
+  path: :memory:
+
+# 日志配置
+logging:
+  level: INFO
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: logs/testing.log
+  max_size_mb: 5
+  backup_count: 3
+
+# 数据处理智能体配置
+data_agent:
+  # 文件处理限制（测试环境更严格）
+  max_file_size_mb: 10
+  max_memory_usage_mb: 100
+  max_rows: 10000
+
+  # 支持的文件格式
+  supported_formats:
+    - csv
+    - json
+    - excel
+    - text
+
+  # 数据清洗配置
+  cleaning:
+    default_missing_strategy: drop  # 测试环境中删除缺失值
+    default_fill_value: ""
+    remove_duplicates: true
+    convert_types: true
+
+  # 性能配置
+  performance:
+    chunk_size: 1000
+    use_multiprocessing: false  # 测试环境禁用多进程
+    max_workers: 1
+
+  # 安全配置
+  security:
+    allowed_directories:
+      - ./config/test_data
+    blocked_extensions:
+      - .exe
+      - .bat
+      - .sh
+      - .py
+
+# 系统配置
+system:
+  check_interval_seconds: 10
+  health_check_timeout: 5
+  max_concurrent_tasks: 5
+
+# 测试配置
+testing:
+  generate_reports: true
+  report_dir: tests/reports/
+  keep_reports_days: 30  # 测试报告保留更长时间
+  detailed_logging: true
+  test_data_dir: ./config/test_data/
+
+  # 测试报告配置
+  reports:
+    unit:
+      format: html
+      include_screenshots: false
+      theme: standard
+    integration:
+      format: html
+      include_screenshots: true
+      theme: dark
+    e2e:
+      format: html
+      include_screenshots: true
+      include_videos: false
+      theme: standard
+
+  # 覆盖率配置
+  coverage:
+    minimum: 80
+    warn_below: 70
+    exclude:
+      - "*/tests/*"
+      - "*/__pycache__/*"
+      - "*/migrations/*"
+
+# 开发工具配置
+development:
+  hot_reload: false
+  debug_mode: false
+  profiling_enabled: false
+  mock_external_services: true

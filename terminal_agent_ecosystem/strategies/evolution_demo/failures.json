@@ -1,0 +1,15 @@
+{
+  "fail_99a4c4f4": {
+    "failure_id": "fail_99a4c4f4",
+    "timestamp": "2026-05-24T05:01:22.237698",
+    "data_pattern": {
+      "has_missing": true,
+      "missing_ratio": 0.8
+    },
+    "attempted_strategy": "numeric_missing_median",
+    "error_type": "high_missing_ratio",
+    "error_message": "缺失值比例过高(80%)，填充策略不可靠",
+    "root_cause": null,
+    "solution": null
+  }
+}
